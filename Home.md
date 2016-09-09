@@ -63,12 +63,12 @@ Installing "Our Partners by WOWProjects" can be done either by searching for "Ou
 
 ## Frequently Asked Questions
 
-# The plugin looks unstyled when I activate it. Why is this?
+### The plugin looks unstyled when I activate it. Why is this?
 
 "Our Partners by WOWProjects" is a lean plugin that aims to keep it's purpose as clean and clear as possible. Thus, we don't load any preset CSS styling, to allow full control over the styling within your theme or child theme.
 You can add a basic styling by coping and pasting the following code into your style.css on your theme. [css code](https://gist.github.com/xicoofficial/51fb6f8db3cf4e6ff461).
 
-# How do I contribute?
+### How do I contribute?
 
 We encourage everyone to contribute their ideas, thoughts and code snippets. This can be done by forking the [repository over at GitHub](https://github.com/wowprojectsco/wp-our-partners).
 
@@ -81,29 +81,29 @@ We encourage everyone to contribute their ideas, thoughts and code snippets. Thi
 3. The organization partners posted.
 
 ## Changelog
-# 1.3.1
+### 1.3.1
 * compatibility with WordPress 4.6.
 * Change WOWDevShop for WOWProjects, the name of the company behind the plugin.
 
-= 1.3.0 =
+### 1.3.0
 * Open each post on a lighbox istead of going to the full page.
 
-= 1.2.2 =
+### 1.2.2 
 * Better html structure for more across theme compatibility.
 
-= 1.2.1 =
+### 1.2.1
 * load a translation file if it exists for the user's language.
 
-= 1.2.0 =
+### 1.2.0
 * Plugin Internationalized
 * Bug Fixes
 
-= 1.1.1 =
+### 1.1.1
 * Fix bugs for using the functions of twentysixteen theme :S
 * Add the email and website links to the single template
 * Remove support for custom fields
 
-= 1.1.0 =
+### 1.1.0
 * Custom Archive template
 * Custom Single template
 * Custom General template
@@ -111,18 +111,18 @@ We encourage everyone to contribute their ideas, thoughts and code snippets. Thi
 * Add support for page attributes: Parent and order
 * Add support for custom fields
 
-== Upgrade Notice ==
-= 1.2.1 =
+### Upgrade Notice
+# 1.2.1 
 * load a translation file if it exists for the user's language.
 
-= 1.2.0 =
+# 1.2.0 
 * Plugin Internationalized
 
-= 1.1.1 =
+# 1.1.1 
 * Updating and fixing bugs
 
-= 1.1.0 =
+# 1.1.0 
 * IMPORTANT! The field 'description' on release v1.0.0 is replaced by the text editor on a default post type. Be sure tu have all your partner descriptions, otherwise you will lost them after the upgrade.
 
-= 1.0.0 =
+# 1.0.0 
 * Initial release. Yeah!
