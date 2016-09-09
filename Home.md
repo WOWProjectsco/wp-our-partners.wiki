@@ -1,4 +1,4 @@
-=== Our Partners by WOWProjects ===
+# Our Partners by WOWProjects
 Contributors: XicoOfficial, wowprojectsco
 Donate link: http://wowprojects.co/
 Tags: partners, company partners, partner category, widget, organization partners
