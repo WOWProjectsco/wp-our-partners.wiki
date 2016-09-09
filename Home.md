@@ -1,6 +1,6 @@
 # Our Partners by WOWProjects
 Contributors: XicoOfficial, wowprojectsco
-Donate link: http://wowprojects.co/
+Donate link: [http://wowprojects.co/](http://wowprojects.co/)
 Tags: partners, company partners, partner category, widget, organization partners
 Requires at least: 3.8
 Tested up to: 4.6
