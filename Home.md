@@ -10,22 +10,22 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 This plugin registers the 'partner' post type, it let's you manage your company partner profiles.
 
-== Description ==
+## Description
 
-= Organization Partners Management =
+# Organization Partners Management
 
 "Our Partners by WOWProjects" is a clean and easy-to-use organization partners management system for WordPress. Load in your partners and display them on a page as posts, with their own categories.
 
-= Support =
+# Support
 
 Looking for a helping hand? [View plugin documentation](http://docs.wowdevshop.com/wordpress/our-partners).
 
-= Get Involved =
+# Get Involved
 
 Looking to contribute code to this plugin? Go ahead and [fork the repository over at GitHub](https://github.com/wowprojectsco/wp-our-partners).
 (submit pull requests to the latest "release-" tag)
 
-== Usage ==
+## Usage
 
 To display your organization partners via a theme or a custom plugin, please use the following code:
 
@@ -39,7 +39,7 @@ Define the loop based on arguments
  Display the contents
 
 
-== Usage Examples ==
+## Usage Examples
 
 `<?php
 $args = array('post_type' => 'bios');
@@ -53,7 +53,7 @@ while ( $loop->have_posts() ) : $loop->the_post();
 </div>
 <?php endwhile;?>`
 
-== Installation ==
+## Installation
 
 Installing "Our Partners by WOWProjects" can be done either by searching for "Our Partners by WOWProjects" via the "Plugins > Add New" screen in your WordPress dashboard, or by using the following steps:
 
@@ -61,18 +61,18 @@ Installing "Our Partners by WOWProjects" can be done either by searching for "Ou
 1. Upload the ZIP file through the "Plugins > Add New > Upload" screen in your WordPress dashboard.
 1. Activate the plugin through the 'Plugins' menu in WordPress
 
-== Frequently Asked Questions ==
+## Frequently Asked Questions
 
-= The plugin looks unstyled when I activate it. Why is this? =
+# The plugin looks unstyled when I activate it. Why is this?
 
 "Our Partners by WOWProjects" is a lean plugin that aims to keep it's purpose as clean and clear as possible. Thus, we don't load any preset CSS styling, to allow full control over the styling within your theme or child theme.
 You can add a basic styling by coping and pasting the following code into your style.css on your theme. [css code](https://gist.github.com/xicoofficial/51fb6f8db3cf4e6ff461).
 
-= How do I contribute? =
+# How do I contribute?
 
 We encourage everyone to contribute their ideas, thoughts and code snippets. This can be done by forking the [repository over at GitHub](https://github.com/wowprojectsco/wp-our-partners).
 
-== Screenshots ==
+## Screenshots
 
 1. The organization partner management screen within the WordPress admin.
 
@@ -80,8 +80,8 @@ We encourage everyone to contribute their ideas, thoughts and code snippets. Thi
 
 3. The organization partners posted.
 
-== Changelog ==
-= 1.3.1 =
+## Changelog
+# 1.3.1
 * compatibility with WordPress 4.6.
 * Change WOWDevShop for WOWProjects, the name of the company behind the plugin.
 
